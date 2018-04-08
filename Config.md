@@ -1,4 +1,4 @@
-Default Config:
+# Default Config
 ```
 [settings]
 minimum_amount=500
