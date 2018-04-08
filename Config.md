@@ -16,16 +16,16 @@ company=bartonp
 app=saving
 ```
 
-Settings:
+# Settings
 * `minimum_amount` is the smallest amount required in pence after the transaction set. Defaults to 500/£5
 * `steam_from_coin_jar` is to take the money from coin jar if you don't have enough. Defaults to True
 * `timezone` is the timezone that you would like to use to be a day. Defaults to Europe/London
 * `offset` is an offset in minutes between your servers time and the one that monzo uses. Default is 2 minutes
 
-Notification:
+# Notification
 * `title` is the title to use in the notification
 * `image_url` is the url to an image to use as the icon in the notification
 * `body` is the body of the notification
 
-Saving:
+# Saving
 This is to configure the saving of where the database goes to
